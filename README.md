@@ -18,7 +18,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/Moosa-natiezen/codegeist-2026">SpecGuard MCP (Codegeist 2026)</a></h4>
+      <h4>🛡️ <a href="https://github.com/Moosa-natiezen/SpecGuard-MCP">SpecGuard MCP (Codegeist 2026)</a></h4>
       <p>
         100% serverless Atlassian Forge guardrail engine bridging AI coding agents (<code>rovo:mcp</code> + <code>SKILL.md</code>) to Jira acceptance criteria, Confluence ADRs, Rovo Chat, and Teamwork Graph with deterministic <code>0–100%</code> spec alignment scoring.
       </p>
